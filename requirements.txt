@@ -1,0 +1,7 @@
+apache-airflow==2.9.3
+pydantic-settings
+psycopg2-binary
+loguru
+python-dotenv
+faker
+kafka-python
